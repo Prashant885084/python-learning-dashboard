@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" role="img" aria-labelledby="title">
+<title id="title">Isometric purple desktop computer with a mint terminal screen and a small houseplant</title>
+<g opacity=".12" fill="#53358d"><ellipse cx="214" cy="212" rx="137" ry="20"/><ellipse cx="192" cy="235" rx="98" ry="12"/></g>
+<g stroke="#29223f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+<!-- Desktop pedestal -->
+<path d="m159 149 91-16 32 21-93 20z" fill="#e1d3ff"/>
+<path d="m189 174 93-20v17l-93 22z" fill="#8274b5"/>
+<path d="m159 149 30 25v19l-30-25z" fill="#b298d8"/>
+<!-- CRT enclosure -->
+<path d="m118 66 109-21q4-1 8 2l39 22q4 3 4 8v69q0 7-7 9l-39 12-112-24z" fill="#8b72bc"/>
+<path d="m118 65 41-24q4-3 9-2l104 27q8 2 3 5l-42 25z" fill="#e2d4ff"/>
+<path d="m122 62 106 27q7 2 7 9v66q0 7-7 5l-106-27q-8-2-8-9V68q0-8 8-6z" fill="#c9b1ed"/>
+<path d="m124 72 96 24q5 1 5 6v45q0 7-6 5l-94-24q-4-1-4-6V77q0-6 3-5z" fill="#6d5d8b"/>
+<path d="m130 78 87 22q3 1 3 4v40l-91-23V81q0-4 1-3z" fill="#a8f4cd"/>
+<path d="m139 91 7 7-7 4m13 5 10 3" fill="none" stroke-width="3.5"/>
+<path d="m141 111 34 9m5 1 9 3" stroke="#389a79" stroke-width="2.5"/>
+<path d="m242 104 25-14m-25 20 25-14m-25 20 25-14" stroke-width="2"/>
+<path d="m125 133 18 5" stroke-width="3"/>
+<path d="m210 155 8 2" stroke="#523f77" stroke-width="3.5"/>
+<path d="m203 154 .5.1" stroke="#ebfeca" stroke-width="3.5"/>
+<!-- Keyboard with keys arranged on perspective grid -->
+<path d="m101 162 111 28q3 1 1 4l-33 22q-3 2-6 1l-109-29v-5z" fill="#8b76b1"/>
+<path d="m102 158 110 28q4 1 1 4l-33 22q-2 1-5 1L66 184q-3-1 0-3l32-22z" fill="#e8d9f6"/>
+<g transform="matrix(1 .257 -.85 .56 103 162)" stroke-width="1.4" fill="#b9a3d2">
+<path d="M0 0h101v7H0zM0 10h101v7H0zM0 20h101v7H0zM0 30h101v7H0z"/>
+<path d="M8 0v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7M12 10v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7M15 20v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7m10-7v7M10 30v7m12-7v7m52-7v7m13-7v7"/>
+</g>
+<!-- Wired mouse -->
+<path d="M231 188q10-8 21-6c25 5 36-12 19-17" fill="none" stroke-width="2"/>
+<path d="M216 199q-4-4 0-8l11-8q5-4 12 0l6 4q3 3 0 7l-12 9q-4 3-10 0z" fill="#e7d4f6"/>
+<path d="m224 186 13 8m-4-11-4 3" stroke-width="1.7"/>
+<!-- Plant leaves and pot -->
+<path d="M306 172q-3-28 12-52m-13 46q-4-18-23-27" fill="none"/>
+<path d="M309 149q-8-22 14-43 7 28-14 43z" fill="#68bc94"/>
+<path d="M300 157q-18-3-24-26 22 4 24 26z" fill="#a3ecc0"/>
+<path d="M308 163q3-20 24-24-4 22-24 24z" fill="#85d6ab"/>
+<path d="m288 169 35 1-5 24q-12 7-25-2z" fill="#ebac99"/>
+<path d="m287 166 2 8q15 8 35-1l1-8z" fill="#f8c8ae"/>
+<ellipse cx="306" cy="165" rx="19" ry="5" fill="#f8c8ae"/>
+<path d="m305 165 1-12" stroke-width="2"/>
+<!-- Floating code window -->
+<path d="m280 38 42 10 1 30-43-10z" fill="#a68bcf"/>
+<path d="m276 35 43 10v30l-43-10z" fill="#fbe6ae"/>
+<path d="m276 42 43 10m-39-12 1 .2m4 .9 1 .2" stroke-width="1.8"/>
+<path d="m289 51-5 3 5 6m15-5 5 6-5 3m-7-11-4 10" stroke-width="2"/>
+</g>
+<g fill="#fff8ed" stroke="#514266" stroke-width="1.5" stroke-linejoin="round"><path d="m85 95 2 7 6 2-6 2-2 7-2-7-6-2 6-2z"/><path d="m246 25 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+</svg>
